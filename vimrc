@@ -59,7 +59,11 @@ syntax on
 
 "set text colorscheme
 set background=dark
-colorscheme solarized
+
+packadd! solarized8
+colorscheme solarized8
+"colorscheme solarized
+"colorscheme darkblue
 
 "set statusline style
 set laststatus=2
